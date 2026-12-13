@@ -30,7 +30,6 @@ jobs:
         with:
           # El token de vuestra cuenta de Claude del equipo (claude setup-token), guardado en Secrets
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          show_full_output: true   # SOLO EN EL ENSAYO, para ver el error. Quitar después
           # Plan B, si claude setup-token no funciona: la clave de Anthropic de la S5, en el secreto ANTHROPIC_API_KEY.
           # Comentad la línea de arriba y quitad el # de esta (gasta del límite de 10 $ de esa clave):
           # anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
