@@ -1,7 +1,27 @@
 {
   "permissions": {
-    "allow": ["Bash(git status)", "Bash(git diff *)"],
-    "ask": ["Bash(git push *)"],
-    "deny": ["Read(./.env)"]
+    "allow": [
+      "Bash(git status)",
+      "Bash(git diff *)"
+    ],
+    "ask": [
+      "Bash(git push *)"
+    ],
+    "deny": [
+      "Read(./.env)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Read|Edit|Write|Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .claude/hooks/freno.js"
+          }
+        ]
+      }
+    ]
   }
 }
